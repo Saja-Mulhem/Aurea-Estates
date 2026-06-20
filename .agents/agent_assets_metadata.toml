@@ -1,0 +1,49 @@
+uploads = []
+
+[[generated]]
+id = "py85DGT2M2lfQuubn5j5g"
+uri = "file://artifacts/aurea-estates/public/hero-bg.png"
+type = "image"
+title = "Brutalist modern villa at dusk"
+
+[[outputs]]
+id = "uHm6nOt2GR9RaZiKSuZvp"
+uri = "file://artifacts/aurea-estates/public/prop-1.jpg"
+type = "image"
+title = "luxury mansion interior modern architecture"
+
+[[outputs]]
+id = "FAhtu32KgLS1PYwWEv8m1"
+uri = "file://artifacts/aurea-estates/public/prop-2.jpg"
+type = "image"
+title = "modern penthouse city view interior"
+
+[[outputs]]
+id = "DFuNi0C25pUkznxr19Wh5"
+uri = "file://artifacts/aurea-estates/public/prop-3.jpg"
+type = "image"
+title = "mediterranean villa architecture exterior"
+
+[[outputs]]
+id = "6CxLCDFk88Au__jauJKV5"
+uri = "file://artifacts/aurea-estates/public/prop-4.jpg"
+type = "image"
+title = "modern oceanfront house exterior twilight"
+
+[[outputs]]
+id = "6R8kTrkBDc-MWNMvY9-fC"
+uri = "file://artifacts/aurea-estates/public/lifestyle-1.jpg"
+type = "image"
+title = "private jet interior luxury"
+
+[[outputs]]
+id = "ucrjaAn89-vbr-wmg7icF"
+uri = "file://artifacts/aurea-estates/public/lifestyle-2.jpg"
+type = "image"
+title = "minimalist modern art gallery interior"
+
+[[outputs]]
+id = "MAhXNcjHNZOcpmGt0Qq1m"
+uri = "file://artifacts/aurea-estates/public/showcase.jpg"
+type = "image"
+title = "ultra premium luxury estate exterior cinematic twilight"

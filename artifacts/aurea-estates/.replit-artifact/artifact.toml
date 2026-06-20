@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "AUREA ESTATES"
+version = "1.0.0"
+id = "artifacts/aurea-estates"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 19127
+
+[services.development]
+run = "pnpm --filter @workspace/aurea-estates run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/aurea-estates", "run", "build" ]
+publicDir = "artifacts/aurea-estates/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19127"
+BASE_PATH = "/"
